@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Software Solution Enterprise (SSE)</title>
+  <meta name="description" content="Software Solution Enterprise (SSE) — Plataforma integral de software para optimizar operaciones y habilitar decisiones inteligentes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;        /* azul oscuro */
+      --card:#111827;      /* gris muy oscuro */
+      --text:#e5e7eb;      /* gris claro */
+      --muted:#9ca3af;     /* gris medio */
+      --brand:#22c55e;     /* verde acento */
+      --brand-2:#10b981;   /* verde acento 2 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1023 0%,#0f172a 40%,#0b1023 100%);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{color:var(--brand-2)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:blur(8px);background:rgba(17,24,39,.6);border-bottom:1px solid rgba(229,231,235,.08);z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;font-weight:700;color:#0b1023}
+    .brand h1{font-size:18px;margin:0}
+    .cta{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid rgba(229,231,235,.15);border-radius:12px;background:rgba(255,255,255,.04)}
+    .cta:hover{background:rgba(255,255,255,.08)}
+    /* Hero */
+    .hero{padding:72px 0}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+    .kicker{color:var(--brand);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+    .title{font-size:40px;line-height:1.1;margin:10px 0 14px}
+    .subtitle{color:var(--muted);font-size:16px;max-width:60ch}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(229,231,235,.08);border-radius:18px;padding:18px}
+    .vision{font-size:18px;line-height:1.6;margin:0}
+    blockquote{margin:0;border-left:4px solid var(--brand);padding-left:16px}
+    /* Secciones */
+    section{padding:28px 0}
+    .section-title{font-size:22px;margin:0 0 14px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .pill{display:inline-block;padding:6px 10px;border:1px solid rgba(229,231,235,.12);border-radius:999px;font-size:12px;color:var(--muted)}
+    .list{display:grid;gap:10px}
+    .list li{background:rgba(255,255,255,.03);border:1px solid rgba(229,231,235,.06);padding:12px;border-radius:12px}
+    /* Footer */
+    footer{border-top:1px solid rgba(229,231,235,.08);padding:24px 0;color:var(--muted);font-size:14px}
+    /* Responsive */
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .title{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">SSE</div>
+        <h1>Software Solution Enterprise</h1>
+      </div>
+      <a class="cta" href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+  <!-- Hero + Visión -->
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">Plataforma integral</div>
+          <h2 class="title">Soluciones de software para grandes organizaciones</h2>
+          <p class="subtitle">
+            Gestiona funciones clave, optimiza operaciones y toma decisiones más inteligentes con una plataforma moderna, segura y escalable.
+          </p>
+          <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+            <span class="pill">Optimización</span>
+            <span class="pill">Conexión de equipos</span>
+            <span class="pill">Eficiencias nuevas</span>
+            <span class="pill">Decisiones inteligentes</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Nuestra visión</h3>
+          <blockquote>
+            <p class="vision">
+              Una plataforma integral de software que empodera a las grandes organizaciones a optimizar operaciones, conectar equipos y desbloquear nuevas eficiencias — permitiendo decisiones más inteligentes y un crecimiento sostenible.
+            </p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios (placeholders que puedes editar) -->
+    <section id="servicios">
+      <h3 class="section-title">¿Qué resolvemos?</h3>
+      <ul class="list">
+        <li><strong>Operaciones unificadas:</strong> integra procesos y áreas para reducir fricción y costos.</li>
+        <li><strong>Analítica para decisiones:</strong> paneles claros para medir desempeño y planear con datos.</li>
+        <li><strong>Colaboración segura:</strong> conecta equipos y partners con controles y permisos.</li>
+      </ul>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h3 class="section-title">Contacto</h3>
+      <div class="card">
+        <p style="margin:0 0 8px"><strong>Software Solution Enterprise (SSE)</strong></p>
+        <p style="margin:0">Contacto: <strong>Yaen Suarez</strong></p>
+        <p style="margin:0">Tel: <a href="tel:+526565648904">656-564-8904</a></p>
+        <p style="margin:8px 0 0;color:var(--muted);font-size:14px">Si quieres, aquí puedes añadir un correo, dirección u horario.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Software Solution Enterprise — Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
